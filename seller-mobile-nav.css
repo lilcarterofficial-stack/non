@@ -1,0 +1,19 @@
+/* Plaude | Seller Centre mobile navigation. Load after seller-dynamics.css. */
+body[data-portal="seller"] .cx-mobile-nav-toggle { display:none; }
+@media (max-width:999px) {
+ body[data-portal="seller"] .header.cx-mobile-nav-ready { overflow:visible; }
+ body[data-portal="seller"] .header.cx-mobile-nav-ready .portal-header { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:8px; align-items:center; }
+ body[data-portal="seller"] .header.cx-mobile-nav-ready .portal-header .brand { min-width:0; }
+ body[data-portal="seller"] .header.cx-mobile-nav-ready .portal-header > a.btn { grid-column:1 / -1; justify-self:start; margin:0; }
+ body[data-portal="seller"] .header.cx-mobile-nav-ready .cx-mobile-nav-toggle { display:inline-flex; grid-column:2; grid-row:1; align-items:center; justify-content:center; gap:7px; min-width:44px; min-height:44px; padding:8px 11px; background:#fff; color:#102d27; border:1px solid #c8d2cc; border-radius:4px; font:600 13px/1.25 'Segoe UI',Arial,sans-serif; cursor:pointer; }
+ body[data-portal="seller"] .cx-mobile-nav-toggle svg { width:20px;height:20px;flex:none; }
+ body[data-portal="seller"] .cx-mobile-nav-toggle .cx-menu-close, body[data-portal="seller"] .cx-mobile-nav-toggle[aria-expanded="true"] .cx-menu-open { display:none; }
+ body[data-portal="seller"] .cx-mobile-nav-toggle[aria-expanded="true"] .cx-menu-close { display:block; }
+ body[data-portal="seller"] .header.cx-mobile-nav-ready .nav-row { display:none; }
+ body[data-portal="seller"] .header.cx-mobile-nav-ready.cx-mobile-nav-open .nav-row { display:flex; flex-direction:column; align-items:stretch; gap:6px; white-space:normal; padding:10px 0 16px; border-top:1px solid #e0e5e2; max-height: min(60vh, 480px); overflow-y:auto; overflow-x:hidden; overscroll-behavior:contain; scrollbar-width:thin; }
+ body[data-portal="seller"] .header.cx-mobile-nav-open .cx-seller-nav-group { display:grid; gap:3px; min-width:0; }
+ body[data-portal="seller"] .header.cx-mobile-nav-open .cx-seller-nav-label { display:block; }
+ body[data-portal="seller"] .header.cx-mobile-nav-open .nav-row :is(a,button) { display:block; width:100%; min-height:44px; text-align:left; white-space:normal; overflow-wrap:anywhere; padding:11px 12px; margin:0; }
+ body[data-portal="seller"] .cx-mobile-nav-toggle:focus-visible, body[data-portal="seller"] .header.cx-mobile-nav-open .nav-row :is(a,button):focus-visible { outline:2px solid #2d5b4b;outline-offset:2px; }
+ body[data-portal="seller"] .portal-section { scroll-margin-top:150px; }
+}

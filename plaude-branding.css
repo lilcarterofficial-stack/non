@@ -1,0 +1,50 @@
+/* Plaude Connex developer attribution. Isolated from application styles. */
+.plaude-credit {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: .3em .55em;
+  font: 500 12px/1.5 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  letter-spacing: normal;
+  text-transform: none;
+  color: inherit;
+}
+.plaude-credit .plaude-wordmark {
+  display: inline-block;
+  font: 800 1.25em/1.1 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  letter-spacing: -.045em;
+  text-transform: none;
+  color: inherit;
+}
+.plaude-credit .plaude-label { font: inherit; color: inherit; }
+.plaude-credit--footer {
+  width: 100%;
+  flex: 0 0 100%;
+  grid-column: 1 / -1;
+  padding: 16px 10px 10px;
+  margin-top: 10px;
+  border-top: 1px solid currentColor;
+  border-top-color: color-mix(in srgb, currentColor 18%, transparent);
+  text-align: center;
+  opacity: .92;
+}
+.plaude-credit--header {
+  justify-content: flex-start;
+  gap: .28em;
+  margin-top: 2px;
+  font-size: 9px;
+  white-space: nowrap;
+}
+.plaude-credit--header .plaude-wordmark { font-size: 1.2em; }
+.plaude-credit--auth {
+  margin: 12px 0 0;
+  padding: 10px 0 0;
+  border-top: 1px solid #dce5df;
+  color: #2d5b4b;
+}
+@media (max-width: 600px) {
+  .plaude-credit--header { display: none; }
+  .plaude-credit--footer { padding-bottom: 22px; }
+}

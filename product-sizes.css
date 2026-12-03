@@ -1,0 +1,17 @@
+/* Shared size editor and size picker. */
+#modal .cx-size-editor,#modal .cx-size-picker{border:1px solid #d9e1dc;border-radius:6px;padding:16px;margin:8px 0;background:#f7faf8;min-width:0}
+#modal .cx-size-editor h3{font:600 18px/1.3 'Segoe UI',Arial,sans-serif;margin:0 0 12px;color:#102d27}
+#modal .cx-size-switch{display:flex;align-items:center;gap:9px;font-weight:600;color:#102d27}
+#modal .cx-size-switch input{width:17px;height:17px;accent-color:#2d5b4b;flex:none}
+#modal .cx-size-note{font-size:12px;line-height:1.5;color:#52665c;margin:8px 0}
+#modal .cx-size-tools,#modal .cx-size-options{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0}
+#modal .cx-size-row{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,.8fr) auto;align-items:end;gap:8px;padding:9px 0;border-bottom:1px solid #dce4df}
+#modal .cx-size-row label{display:grid;gap:4px;min-width:0;font-size:12px;font-weight:600;color:#283e34}
+#modal .cx-size-row input{width:100%;min-width:0;border-radius:4px}
+#modal .cx-size-row .cx-size-remove{color:#963b35}
+#modal .cx-size-picker legend{font-weight:700;color:#102d27;padding:0 5px}
+#modal .cx-size-option{background:white;border:1px solid #aebeb5;min-height:39px;white-space:normal}
+#modal .cx-size-option[aria-pressed="true"]{background:#2d5b4b;color:white;border-color:#2d5b4b}
+#modal .cx-size-option:disabled{opacity:.55;text-decoration:line-through}
+#modal [hidden]{display:none!important}
+@media(max-width:600px){#modal .cx-size-row{grid-template-columns:1fr 1fr}#modal .cx-size-editor,#modal .cx-size-picker{padding:12px}}

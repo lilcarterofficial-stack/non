@@ -1,0 +1,52 @@
+/* Plaude Connex | Account Centre presentation only. Load after existing CSS. */
+:root{--ac-forest:#102d27;--ac-ink:#182c26;--ac-muted:#5f6d66;--ac-gold:#d8b66d;--ac-bg:#f4f6f4;--ac-line:#dce4de;--ac-soft:#eaf1ec;--ac-shadow:0 4px 18px #102d2708}
+body{background:var(--ac-bg);color:var(--ac-ink);font:15px/1.6 'DM Sans',Manrope,system-ui,sans-serif;min-height:100vh}
+body [hidden]{display:none!important}
+body>.wrap,body>header>.wrap{max-width:1320px;padding-inline:clamp(18px,3vw,42px);width:100%}
+body>header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--ac-line)}
+body>header .top{min-height:78px;gap:18px;padding-block:12px}
+body>header .brand{gap:12px;color:var(--ac-forest);font-size:14px;letter-spacing:.055em}
+body>header .mark{width:45px;height:45px;border-radius:10px;font-size:16px}
+body>header .brand small{font-weight:500;font-size:12px;margin-top:1px}
+body>header nav{gap:8px;font-size:13px;font-weight:650}
+body>header nav a{padding:9px 12px;border-radius:8px}
+body>header nav a:hover{background:var(--ac-soft);text-decoration:none}
+#logout{border-color:var(--ac-line);font-size:13px;padding:8px 15px}
+main>.hero{position:relative;overflow:hidden;isolation:isolate;background:linear-gradient(112deg,#102d27 0%,#1e4438 75%,#355d4d 100%);border-radius:16px;padding:30px 34px;margin-top:28px;box-shadow:var(--ac-shadow)}
+main>.hero::after{content:'';position:absolute;width:300px;height:300px;border:1px solid #d8b66d44;border-radius:50%;right:-70px;top:-126px;box-shadow:0 0 0 35px #d8b66d0b,0 0 0 70px #d8b66d08;z-index:-1;pointer-events:none}
+main>.hero h1{font-size:clamp(30px,4vw,43px);letter-spacing:-.045em;line-height:1.15;margin:7px 0 9px;font-weight:750}
+main>.hero p:last-child{margin:0;max-width:62ch;color:#d7e4dc}
+.eyebrow{font-size:10px;letter-spacing:.15em;font-weight:800}.eyebrow.dark{color:#436756;margin-bottom:8px}
+#message{margin:16px 0;color:var(--ac-muted);font-size:13px;padding:10px 14px;background:#fff;border:1px solid var(--ac-line);border-radius:8px;overflow-wrap:anywhere}
+#message.error{background:#fff4f2;border-color:#e6b9b4;color:#a32d2d!important}
+#account{display:grid;grid-template-columns:minmax(225px, .68fr) minmax(0,2fr);gap:20px;align-items:start}
+#account>.summary{position:sticky;top:96px;display:flex;flex-direction:column;align-items:flex-start;gap:16px;overflow:hidden;margin:0;padding:27px 22px 25px;border-top:4px solid var(--ac-gold)}
+#account>.summary .avatar{width:86px;height:86px;box-shadow:0 0 0 5px var(--ac-soft);font-size:25px;margin:5px 0 0;border-radius:50%}
+#account>.summary>div:last-child{min-width:0;width:100%}
+#name{font-size:23px;line-height:1.25;overflow-wrap:anywhere;margin-bottom:8px}
+#role{display:inline-block;background:var(--ac-soft);color:#285341;border-radius:5px;padding:4px 9px;font-size:12px;font-weight:700;margin:0 0 10px}
+#email{font-size:13px;color:var(--ac-muted);overflow-wrap:anywhere}
+#account>.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+main .panel{background:#fff;border:1px solid var(--ac-line);border-radius:13px;box-shadow:var(--ac-shadow);padding:24px;min-width:0;overflow-wrap:anywhere}
+#account .grid .panel{margin:0;align-self:stretch}
+#account .grid .panel h2{font-size:20px;line-height:1.3;margin-bottom:12px;font-weight:750;letter-spacing:-.025em}
+#account .grid .panel p:not(.eyebrow){font-size:14px;color:var(--ac-muted);margin:8px 0 14px}
+#account .grid .panel .pill{color:var(--ac-forest);font-size:12px;border-radius:6px;padding:6px 10px;background:var(--ac-soft)}
+main form{gap:13px}main label{font-size:13px;font-weight:650;gap:7px}
+main input:not([type=checkbox]):not([type=radio]){border:1px solid #cbd6cf;border-radius:8px;min-height:44px;padding:10px 12px;font-size:14px;min-width:0}
+main input:not([type=checkbox]):not([type=radio]):focus{border-color:#557f6b}
+main .check{padding:11px;background:#f4f7f4;border:1px solid var(--ac-line);border-radius:8px;font-size:13px}
+main .check input{flex:none;accent-color:var(--ac-forest)}
+main button,main .primary{min-height:42px;border-radius:8px;font-size:13px;font-weight:700;max-width:100%;white-space:normal}
+main .primary{background:var(--ac-forest);border-color:var(--ac-forest);color:#fff}
+main .primary:hover:not(:disabled){background:#245343}
+main button:disabled{background:#f2f4f2;color:#5f6d66;border-color:var(--ac-line);opacity:.8}
+main .link{display:block;font-size:13px;font-weight:700;border-top:1px solid var(--ac-line);padding-top:12px;margin-top:13px;line-height:1.4;color:#285341}
+main .link:hover{text-decoration:underline}
+#guest,#mfa{max-width:740px;margin:0 auto 24px}
+#guest form,#mfa form{max-width:460px}
+body>footer.wrap{margin-top:12px;padding-block:22px!important;font-size:12px;color:var(--ac-muted)}
+@media(max-width:1150px) and (min-width:851px){#account{grid-template-columns:minmax(190px,.6fr) minmax(0,2fr)}#account>.grid{grid-template-columns:1fr}}
+@media(max-width:850px){#account{grid-template-columns:1fr;gap:15px}#account>.summary{position:static;flex-direction:row;align-items:center;gap:18px;padding:20px}#account>.summary .avatar{width:66px;height:66px;margin:0;font-size:21px}#name{font-size:21px}#role{margin-bottom:3px}}
+@media(max-width:620px){body>header{position:static}body>header .top{gap:12px}body>header nav{width:100%;flex-wrap:wrap;gap:4px}body>header nav a{padding:6px 8px}main>.hero{padding:23px 20px;margin-top:16px;border-radius:12px}#account>.grid{grid-template-columns:1fr;gap:12px}main .panel{padding:19px}#message{margin:12px 0}main>.hero h1{font-size:32px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}

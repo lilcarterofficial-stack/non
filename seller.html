@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Manage student business listings and inventory.">
+<title>Entrepreneur Portal | Plaude Connex</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="marketplace.css?v=2">
+<link rel="stylesheet" href="seller-pro.css">
+<link rel="stylesheet" href="auth-pro.css">
+  <style>
+/* Homepage-only enhancements. Existing project styles and script remain in use. */
+.brand .brand-mark.logo-mark{display:grid;place-items:center;background:#fff;border:1px solid #e5e7e2;padding:3px;overflow:hidden;flex-shrink:0;width:48px;height:48px;letter-spacing:0}
+.logo-mark .brand-logo{display:block;width:100%;height:100%;object-fit:contain;min-width:0;min-height:0}
+.connex-portal-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.connex-portal-card{display:flex;flex-direction:column;gap:12px;min-width:0;padding:23px;border:1px solid #e0e7e1;border-radius:14px;background:#fff;transition:transform .18s,border-color .18s;overflow-wrap:anywhere}
+.connex-portal-card:hover{transform:translateY(-3px);border-color:#2d5b4b}.connex-portal-card:focus-visible,.connex-shortcuts a:focus-visible{outline:3px solid #d8b66d;outline-offset:3px}
+.connex-portal-card h3{font:800 20px Manrope,system-ui,sans-serif;margin:0;color:#102d27}.connex-portal-card p{font-size:14px;line-height:1.55;color:#53645b;margin:0;flex:1}.connex-portal-card .connex-card-link{font-size:13px;font-weight:700;color:#2d5b4b}.connex-card-number{font-size:10px;letter-spacing:1.7px;color:#69756f;font-weight:700}.connex-shortcuts{display:flex;flex-wrap:wrap;gap:12px 20px;padding:20px 0;font-size:13px;color:inherit}.connex-shortcuts a{text-decoration:underline;text-underline-offset:4px}.connex-join-links{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0}.connex-join-links .button{white-space:normal}.connex-join-links .button-dark{color:white}.connex-note{font-size:12px;line-height:1.6;color:#53645b;margin:0}.connex-portal-section{scroll-margin-top:100px}
+@media(max-width:1000px){.connex-portal-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.connex-portal-grid{grid-template-columns:1fr;gap:10px}.connex-portal-card{padding:18px}.brand .brand-mark.logo-mark{width:42px;height:42px}}
+@media(prefers-reduced-motion:reduce){.connex-portal-card{transition:none}.connex-portal-card:hover{transform:none}}
+</style>
+<link rel="stylesheet" href="plaude-branding.css">
+<link rel="stylesheet" href="seller-dynamics.css">
+<link rel="stylesheet" href="product-sizes.css">
+<link rel="stylesheet" href="seller-mobile-nav.css">
+</head>
+<body data-portal="seller">
+<div class="topline"><div class="wrap"><span>Plaude Connex · Entrepreneur portal</span><span class="right">South Africa · ZAR</span></div></div>
+<header class="header"><div class="wrap"><div class="header-row portal-header"><a class="brand" href="seller.html"><span class="brand-mark logo-mark"><img src="images/plaude-connex.svg" alt="Plaude Connex logo" class="brand-logo" /></span><span><strong>PLAUDE CONNEX</strong><small>Entrepreneur portal</small></span></a><a class="btn" href="marketplace.html" target="_blank" rel="noopener">View customer marketplace ↗</a></div><nav class="nav-row" aria-label="Seller navigation"><a href="#overview">Overview</a><a href="#inventory">Listings &amp; inventory</a><a href="#profiles">Businesses</a><a href="#seller-orders">Orders</a><a href="trust.html?mode=seller">Customer reviews ↗</a><button class="text-button push" data-action="account" id="accountButton">Sign in</button> <a href="delivery.html?mode=seller">Deliveries</a><a href="delivery.html?mode=seller&amp;tab=notifications">Notifications <span data-notification-count></span></a><a href="business-finance.html?mode=seller">Business Finance ↗</a> <a href="finance.html?mode=seller">Test payment records ↗</a><a href="bookings.html?mode=seller">Manage service bookings</a><a href="community.html">Campus Hub</a><a href="profiles.html">Student Network</a><a href="feed.html">Social Feed</a><a href="security.html">Security &amp; Privacy</a></nav></div></header>
+<div class="wrap"><p class="notice connection-status" id="connectionStatus" role="status">Connecting to the marketplace…</p></div><section class="wrap section" id="sellerGate"><div class="panel gate-panel"><div class="eyebrow muted">Entrepreneur access</div><h2>Sign in to manage your business.</h2><p class="muted" id="gateMessage">Create a seller account or sign in to your existing account.</p><div class="actions"><button class="btn primary" data-action="account">Sign in / Register</button><a class="btn" href="marketplace.html">Customer marketplace</a></div></div></section><main id="portalMain" hidden>
+<section class="portal-hero"><div class="wrap"><div class="eyebrow">Plaude Connex · Seller workspace</div><h1>Build your business.<br><span>Reach your community.</span></h1><p>Manage your storefront, publish products and services, and monitor your inventory from one dedicated workspace.</p><div class="actions"><button class="btn gold" data-action="listing">+ New listing</button><button class="btn outline" data-action="business">+ Business profile</button></div></div></section>
+<section class="section wrap portal-section" id="overview"><div class="section-head"><div><div class="eyebrow muted">Business overview</div><h2>Seller dashboard</h2><p class="muted">Active listings appear on the customer marketplace automatically.</p></div></div><p class="notice">Your listings belong to your account. Published products appear on the shared marketplace. Seller registration is self-service and is not university verification.</p><div class="portal-stats" id="sellerStats"></div></section>
+<section class="section wrap portal-section" id="inventory"><div class="section-head"><div><div class="eyebrow muted">Catalogue management</div><h2>Listings &amp; inventory</h2><p class="muted">Pause a listing to hide it from customers. Out-of-stock active listings remain visible.</p></div><button class="btn primary" data-action="listing">+ New listing</button></div><div class="panel portal-panel" id="sellerInventory"></div></section>
+<section class="section wrap portal-section" id="profiles"><div class="section-head"><div><div class="eyebrow muted">Brand management</div><h2>Business profiles</h2><p class="muted">Manage your public storefront and business advertisements.</p></div><button class="btn primary" data-action="business">+ Business profile</button></div><div class="panel portal-panel" id="sellerProfiles"></div></section>
+<section class="section wrap portal-section" id="seller-orders"><div class="section-head"><div><div class="eyebrow muted">Order management</div><h2>Orders &amp; sales</h2><p class="muted">Accept orders, arrange collection and update the customer’s order status.</p></div></div><div class="panel portal-panel" id="sellerOrders"></div></section>
+</main><footer class="footer"><div class="wrap"><h3>PLAUDE CONNEX · Entrepreneur portal</h3><p>Connect. Create. Grow.</p><p class="footer-bottom small">© <span id="year"></span> Plaude Connex · Independent marketplace pilot, not an official university service.</p></div>
+<div class="plaude-credit plaude-credit--footer"><span class="plaude-label">Powered by</span><span class="plaude-wordmark">Plaude</span></div>
+</footer>
+<dialog id="modal" aria-labelledby="modalTitle"><div class="modal-head"><h2 id="modalTitle"></h2><button class="icon-btn" id="closeModal" aria-label="Close dialog">✕</button></div><div class="modal-body" id="modalBody"></div></dialog><div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="config.js"></script>
+<script src="marketplace.js?v=6"></script>
+
+<script src="notification-badge.js"></script>
+<script src="account-options.js"></script>
+<script src="account-link.js"></script>
+<script src="auth-pro.js"></script>
+<script src="plaude-branding.js" defer></script>
+<script src="product-sizes.js"></script>
+<script src="seller-mobile-nav.js" defer></script>
+</body>
+</html>

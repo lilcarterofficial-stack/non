@@ -1,0 +1,81 @@
+/* Plaude Connex | Seller Centre presentation only. All rules scoped to seller.html. */
+body[data-portal="seller"]{--sp-forest:#102d27;--sp-ink:#172c25;--sp-muted:#5e6c64;--sp-gold:#d8b66d;--sp-bg:#f4f6f4;--sp-line:#dce4de;--sp-soft:#eaf1ec;--sp-sidebar:248px;background:var(--sp-bg);color:var(--sp-ink);min-height:100vh;font-family:'DM Sans',Manrope,system-ui,sans-serif}
+body[data-portal="seller"] [hidden]{display:none!important}
+body[data-portal="seller"] .wrap{width:min(1400px,calc(100% - 56px));margin-inline:auto}
+body[data-portal="seller"] .topline{background:#fff;color:var(--sp-muted);border-bottom:1px solid var(--sp-line);font-size:12px;padding:12px 0}
+body[data-portal="seller"] .topline .wrap{gap:12px}
+body[data-portal="seller"] .header{background:var(--sp-forest);color:#fff;border:0;backdrop-filter:none;box-shadow:none}
+body[data-portal="seller"] .header .brand{color:#fff;gap:11px}
+body[data-portal="seller"] .header .brand-mark{background:#214538;color:var(--sp-gold);border:1px solid #d8b66d55;border-radius:10px;flex:none}
+body[data-portal="seller"] .header .brand small{color:#b8c9bf}
+body[data-portal="seller"] .header .portal-header>.btn{background:#1d4135;border-color:#527061;color:#eaf1ec;font-size:12px;white-space:normal;text-align:center}
+body[data-portal="seller"] .nav-row{color:#dce8df;font-size:13px;font-weight:600;gap:5px}
+body[data-portal="seller"] .nav-row a,body[data-portal="seller"] .nav-row button{color:inherit;border-radius:7px;text-decoration:none;padding:10px 12px;line-height:1.4}
+body[data-portal="seller"] .nav-row a:hover,body[data-portal="seller"] .nav-row button:hover{background:#285043;color:#fff;text-decoration:none}
+body[data-portal="seller"] .nav-row .push{margin:0;color:var(--sp-gold);background:#1e4036;border:1px solid #527061;overflow-wrap:anywhere}
+body[data-portal="seller"] .nav-row [data-notification-count]{color:var(--sp-gold)}
+body[data-portal="seller"] #connectionStatus{font-size:12px;border-radius:8px;padding:9px 13px;margin:18px 0 14px;background:#fff;border:1px solid var(--sp-line);color:var(--sp-muted);overflow-wrap:anywhere}
+body[data-portal="seller"] #portalMain{min-width:0}
+body[data-portal="seller"] .portal-hero{position:relative;isolation:isolate;overflow:hidden;width:min(1400px,calc(100% - 56px));margin:0 auto;background:linear-gradient(112deg,#102d27,#224a3d 80%,#365a4a);border-radius:15px;padding:30px 0;color:#fff}
+body[data-portal="seller"] .portal-hero::after{content:'';position:absolute;right:-55px;top:-135px;width:310px;height:310px;border:1px solid #d8b66d40;border-radius:50%;box-shadow:0 0 0 33px #d8b66d10,0 0 0 66px #d8b66d08;z-index:-1;pointer-events:none}
+body[data-portal="seller"] .portal-hero .wrap{width:calc(100% - 62px)}
+body[data-portal="seller"] .portal-hero .eyebrow{font-size:10px;font-weight:750;letter-spacing:.15em;color:var(--sp-gold)}
+body[data-portal="seller"] .portal-hero h1{font:750 clamp(29px,3.5vw,43px)/1.12 Manrope,'DM Sans',system-ui,sans-serif;letter-spacing:-.04em;margin:9px 0 12px;max-width:750px;color:#fff}
+body[data-portal="seller"] .portal-hero h1 span{color:var(--sp-gold)}
+body[data-portal="seller"] .portal-hero p{font-size:14px;line-height:1.6;color:#d3e2d8;margin:0 0 20px;max-width:62ch}
+body[data-portal="seller"] .portal-hero .actions{gap:10px}
+body[data-portal="seller"] .btn{border-radius:8px;font-weight:650;min-height:36px;font-size:12px;padding:9px 13px;white-space:normal}
+body[data-portal="seller"] .btn.primary{background:var(--sp-forest);border-color:var(--sp-forest);color:white}
+body[data-portal="seller"] .btn.gold{background:var(--sp-gold);border-color:var(--sp-gold);color:var(--sp-forest)}
+body[data-portal="seller"] .btn.outline{background:transparent;color:#fff;border-color:#94ac9d}
+body[data-portal="seller"] .portal-section{padding:26px 0 6px;scroll-margin-top:22px}
+body[data-portal="seller"] .section-head{margin-bottom:14px;align-items:flex-end;flex-wrap:wrap;gap:14px}
+body[data-portal="seller"] .section-head h2{font:750 clamp(23px,2.5vw,29px)/1.25 Manrope,'DM Sans',system-ui,sans-serif;letter-spacing:-.035em;margin:0 0 4px}
+body[data-portal="seller"] .section-head .eyebrow{font-size:10px;color:#557261;letter-spacing:.13em;margin-bottom:6px}
+body[data-portal="seller"] .section-head p{font-size:13px;line-height:1.6;color:var(--sp-muted);margin:0}
+body[data-portal="seller"] #overview>.notice{font-size:12px;line-height:1.55;border-radius:8px;margin:7px 0;padding:10px 13px;background:#fff;border:1px solid var(--sp-line);color:var(--sp-muted)}
+body[data-portal="seller"] #sellerApprovalNotice{border-left:3px solid var(--sp-gold)!important}
+body[data-portal="seller"] .portal-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(155px,100%),1fr));gap:12px;margin-top:15px}
+body[data-portal="seller"] .panel{background:#fff;border:1px solid var(--sp-line);border-radius:12px;box-shadow:0 4px 16px #102d2707;min-width:0}
+body[data-portal="seller"] .portal-stat{padding:19px 17px;border-top:3px solid #92ab98}
+body[data-portal="seller"] .portal-stat:nth-child(2n){border-top-color:var(--sp-gold)}
+body[data-portal="seller"] .portal-stat p{color:var(--sp-muted);font-size:12px;margin:0;line-height:1.5}
+body[data-portal="seller"] .portal-stat strong{font:800 clamp(23px,2.5vw,30px)/1.25 Manrope,'DM Sans',system-ui,sans-serif;letter-spacing:-.035em;color:var(--sp-forest);margin-top:10px;overflow-wrap:anywhere}
+body[data-portal="seller"] .portal-panel{padding:16px 20px}
+body[data-portal="seller"] .portal-line{padding:15px 0;gap:14px;flex-wrap:wrap;border-bottom:1px solid var(--sp-line);align-items:center}
+body[data-portal="seller"] .portal-line:last-child{border-bottom:0}
+body[data-portal="seller"] .portal-line .thumb{width:66px;height:66px;object-fit:cover;border-radius:8px;flex:none}
+body[data-portal="seller"] .portal-line .grow{min-width:120px;overflow-wrap:anywhere}
+body[data-portal="seller"] .portal-line .grow>strong{font-size:15px;font-weight:750}
+body[data-portal="seller"] .portal-line .grow p{font-size:12px;line-height:1.55;margin:4px 0 0}
+body[data-portal="seller"] .portal-line .actions{gap:7px}
+body[data-portal="seller"] .order-card{background:#fff;border:1px solid var(--sp-line);border-radius:10px;margin:12px 0;padding:17px;overflow-wrap:anywhere}
+body[data-portal="seller"] .order-card .between{flex-wrap:wrap;gap:8px}
+body[data-portal="seller"] .order-card .actions{gap:8px;flex-wrap:wrap}
+body[data-portal="seller"] .order-card .order-total{font-weight:800;color:var(--sp-forest);margin:12px 0}
+body[data-portal="seller"] .portal-panel .empty{background:#f5f7f5;border:1px dashed #cbd7cf;border-radius:10px;padding:32px 15px;min-height:150px}
+body[data-portal="seller"] .portal-panel .empty .empty-symbol{background:var(--sp-soft);color:var(--sp-forest);border-radius:12px}
+body[data-portal="seller"] #sellerGate{padding:24px 0;min-height:300px}
+body[data-portal="seller"] #sellerGate .gate-panel{max-width:760px;padding:32px}
+body[data-portal="seller"] #sellerGate h2{font-size:29px;letter-spacing:-.04em;line-height:1.2;margin:10px 0}
+body[data-portal="seller"] .footer{background:transparent;color:var(--sp-muted);border-top:1px solid var(--sp-line);padding:22px 0;margin-top:30px}
+body[data-portal="seller"] .footer h3{color:var(--sp-forest);font-size:13px}
+body[data-portal="seller"] .footer p{font-size:12px;color:var(--sp-muted)}
+body[data-portal="seller"] :is(button,a,input,select,textarea):focus-visible{outline:3px solid #b28a43;outline-offset:3px}
+@media(min-width:1000px){
+ body[data-portal="seller"]{padding-left:var(--sp-sidebar)}
+ body[data-portal="seller"] .header{position:fixed;left:0;top:0;bottom:0;width:var(--sp-sidebar);overflow-y:auto;overscroll-behavior:contain;z-index:20;scrollbar-width:thin;scrollbar-color:#557261 #102d27}
+ body[data-portal="seller"] .header>.wrap{width:100%;padding:0 15px;max-width:none}
+ body[data-portal="seller"] .portal-header{display:flex;flex-direction:column;align-items:stretch;min-height:0;gap:19px;padding:24px 5px 20px;border-bottom:1px solid #36564b}
+ body[data-portal="seller"] .portal-header .brand{align-self:flex-start;min-width:0}
+ body[data-portal="seller"] .portal-header .brand strong{font-size:13px;letter-spacing:.04em;white-space:nowrap}
+ body[data-portal="seller"] .nav-row{display:flex;flex-direction:column;align-items:stretch;white-space:normal;padding:16px 0 24px;overflow:visible}
+ body[data-portal="seller"] .nav-row a,body[data-portal="seller"] .nav-row button{text-align:left;display:block;width:100%;max-width:100%}
+ body[data-portal="seller"] .nav-row a[href^="#"]{border-left:2px solid #466b59}
+ body[data-portal="seller"] .nav-row a[href="#overview"]{font-weight:750}
+ body[data-portal="seller"] .nav-row .push{order:-1;margin-bottom:12px}
+}
+@media(max-width:999px){body[data-portal="seller"] .header{position:sticky;top:0;z-index:20}body[data-portal="seller"] .header-row{min-height:0;padding:12px 0;gap:10px}body[data-portal="seller"] .nav-row{padding:0 0 9px;overflow-x:auto;white-space:nowrap;gap:4px;scrollbar-width:thin}body[data-portal="seller"] .nav-row a,body[data-portal="seller"] .nav-row button{flex:none;padding:8px 10px}body[data-portal="seller"] .portal-section{scroll-margin-top:145px}}
+@media(max-width:650px){body[data-portal="seller"] .wrap,body[data-portal="seller"] .portal-hero{width:calc(100% - 28px)}body[data-portal="seller"] .topline .right{display:none}body[data-portal="seller"] .portal-header>.btn{font-size:10px;min-height:32px;padding:6px 9px}body[data-portal="seller"] .portal-hero{padding:24px 0;border-radius:12px}body[data-portal="seller"] .portal-hero .wrap{width:calc(100% - 38px)}body[data-portal="seller"] .portal-hero h1{font-size:29px}body[data-portal="seller"] .portal-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}body[data-portal="seller"] .portal-stat{padding:14px}body[data-portal="seller"] .portal-panel{padding:12px}body[data-portal="seller"] .portal-line .actions{width:100%}body[data-portal="seller"] .portal-line .thumb{width:54px;height:54px}body[data-portal="seller"] .order-card{padding:13px}body[data-portal="seller"] #sellerGate .gate-panel{padding:22px}body[data-portal="seller"] .portal-section{padding-top:21px}}
+@media print{body[data-portal="seller"]{padding-left:0;background:#fff}body[data-portal="seller"] .header{display:none!important}}
+@media(prefers-reduced-motion:reduce){body[data-portal="seller"] *{scroll-behavior:auto!important;transition:none!important}}

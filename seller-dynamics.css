@@ -1,0 +1,46 @@
+/* Plaude | Plaude Connex | Fluent-inspired seller workspace. Load after seller-pro.css. */
+body[data-portal="seller"]{--sp-sidebar:252px;--sp-bg:#f5f6f8;--sp-line:#dce1e5;--sp-ink:#202a27;--sp-muted:#5a6663;font-family:'Segoe UI',Arial,sans-serif;background:var(--sp-bg);color:var(--sp-ink)}
+body[data-portal="seller"] :is(h1,h2,h3,h4,.portal-stat strong,.brand){font-family:'Segoe UI',Arial,sans-serif;letter-spacing:-.018em}
+body[data-portal="seller"] .header{background:#fff;color:#202a27;border-right:1px solid #dce1e5;box-shadow:none;scrollbar-color:#bbc7c0 #fff}
+body[data-portal="seller"] .header .brand{color:#102d27}
+body[data-portal="seller"] .header .brand small{color:#58645f}
+body[data-portal="seller"] .header .portal-header>.btn{background:#fff;border:1px solid #c8d2cc;color:#214c3c;border-radius:4px}
+body[data-portal="seller"] .portal-header{border-color:#e1e5e2}
+body[data-portal="seller"] .nav-row{color:#35433c;gap:8px;font-size:13px}
+body[data-portal="seller"] .nav-row a,body[data-portal="seller"] .nav-row button{border-radius:4px;padding:9px 12px;border-left:0;color:inherit;line-height:1.45}
+body[data-portal="seller"] .nav-row a:hover,body[data-portal="seller"] .nav-row button:hover{background:#edf4ef;color:#102d27}
+body[data-portal="seller"] .nav-row .push{background:#edf4ef;color:#183f32;border:1px solid #d3e0d8;margin:0}
+body[data-portal="seller"] .nav-row [data-notification-count]{color:#2d5b4b}
+body[data-portal="seller"] .cx-seller-nav-group{display:grid;gap:3px;min-width:0}
+body[data-portal="seller"] .cx-seller-nav-label{font-size:10px;text-transform:uppercase;letter-spacing:.09em;color:#68746e;font-weight:700;padding:9px 12px 4px}
+body[data-portal="seller"] .nav-row a[href="#overview"]{background:#eaf1ec;color:#102d27;border-left:3px solid #2d5b4b}
+body[data-portal="seller"] .portal-hero{background:#fff;border:1px solid #dce1e5;border-radius:6px;color:#102d27;padding:28px 0;box-shadow:0 1px 2px #102d2709}
+body[data-portal="seller"] .portal-hero::after{display:none}
+body[data-portal="seller"] .portal-hero .eyebrow{color:#557261}
+body[data-portal="seller"] .portal-hero h1{font:600 clamp(27px,3vw,38px)/1.2 'Segoe UI',Arial,sans-serif;color:#102d27;letter-spacing:-.025em}
+body[data-portal="seller"] .portal-hero h1 span{color:#2d5b4b}
+body[data-portal="seller"] .portal-hero p{color:#51615b}
+body[data-portal="seller"] .portal-hero .btn.gold{background:#2d5b4b;color:#fff;border-color:#2d5b4b}
+body[data-portal="seller"] .portal-hero .btn.outline{background:#fff;color:#214c3c;border-color:#b7c9bf}
+body[data-portal="seller"] .panel,body[data-portal="seller"] .order-card{border-radius:6px;box-shadow:0 1px 3px #102d270a}
+body[data-portal="seller"] .portal-stat{border-top:1px solid #dce1e5;border-left:3px solid #2d5b4b;padding:17px}
+body[data-portal="seller"] .portal-stat:nth-child(2n){border-top-color:#dce1e5;border-left-color:#d8b66d}
+body[data-portal="seller"] .portal-stat strong{font:600 clamp(22px,2.2vw,29px)/1.3 'Segoe UI',Arial,sans-serif}
+body[data-portal="seller"] .section-head h2{font:600 24px/1.3 'Segoe UI',Arial,sans-serif;letter-spacing:-.02em}
+body[data-portal="seller"] .portal-section{padding-top:25px}
+body[data-portal="seller"] .btn{border-radius:4px;font-size:13px;font-weight:600;min-height:36px}
+body[data-portal="seller"] .portal-line .actions{flex-wrap:wrap}
+body[data-portal="seller"] .portal-line .grow>strong{font-weight:600}
+body[data-portal="seller"] .portal-line .thumb{border-radius:5px}
+body[data-portal="seller"] .portal-line{padding:14px 10px}
+body[data-portal="seller"] .portal-line:nth-child(even){background:#f8faf9}
+body[data-portal="seller"] .portal-line[hidden]{display:none!important}
+body[data-portal="seller"] .cx-inventory-tools{display:flex;align-items:center;background:#fff;border:1px solid #dce1e5;border-radius:6px;padding:12px 16px;margin-bottom:10px}
+body[data-portal="seller"] .cx-inventory-tools label{display:grid;gap:5px;color:#35433c;font-size:12px;font-weight:600;width:min(100%,420px)}
+body[data-portal="seller"] .cx-inventory-tools input{min-width:0;width:100%;border-radius:4px}
+body[data-portal="seller"] #sellerGate .gate-panel{border-radius:6px}
+@media(min-width:1000px){body[data-portal="seller"] .nav-row{align-items:stretch}body[data-portal="seller"] .nav-row .cx-seller-nav-group{width:100%}body[data-portal="seller"] .nav-row a[href^="#"]{border-left-color:transparent}body[data-portal="seller"] .nav-row a[href="#overview"]{border-left-color:#2d5b4b}}
+@media(max-width:999px){body[data-portal="seller"] .cx-seller-nav-group{display:contents}body[data-portal="seller"] .cx-seller-nav-label{display:none}body[data-portal="seller"] .nav-row{display:flex;flex-wrap:nowrap;overflow:auto}body[data-portal="seller"] .nav-row a,body[data-portal="seller"] .nav-row button{white-space:nowrap}body[data-portal="seller"] .portal-hero{padding:23px 0}}
+@media(max-width:550px){body[data-portal="seller"] .portal-hero .wrap{width:calc(100% - 32px)}body[data-portal="seller"] .portal-line{padding:12px 0}body[data-portal="seller"] .portal-line .actions .btn{min-height:40px}}
+
+body[data-portal="seller"] .cx-seller-nav-group .push{order:0}

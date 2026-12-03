@@ -1,0 +1,22 @@
+{
+  "id": "./feed.html",
+  "name": "Plaude Connex",
+  "short_name": "Plaude Connex",
+  "start_url": "./feed.html",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#102d27",
+  "background_color": "#f5f4ef",
+  "icons": [
+    {
+      "src": "connex-push-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "connex-push-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Plaude Connex connects students, businesses and the University of Mpumalanga community." />
+  <title>Plaude Connex | Connect. Create. Grow.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+/* Homepage-only enhancements. Existing project styles and script remain in use. */
+.brand .brand-mark.logo-mark{display:grid;place-items:center;background:#fff;border:1px solid #e5e7e2;padding:3px;overflow:hidden;flex-shrink:0;width:48px;height:48px;letter-spacing:0}
+.logo-mark .brand-logo{display:block;width:100%;height:100%;object-fit:contain;min-width:0;min-height:0}
+.connex-portal-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.connex-portal-card{display:flex;flex-direction:column;gap:12px;min-width:0;padding:23px;border:1px solid #e0e7e1;border-radius:14px;background:#fff;transition:transform .18s,border-color .18s;overflow-wrap:anywhere}
+.connex-portal-card:hover{transform:translateY(-3px);border-color:#2d5b4b}.connex-portal-card:focus-visible,.connex-shortcuts a:focus-visible{outline:3px solid #d8b66d;outline-offset:3px}
+.connex-portal-card h3{font:800 20px Manrope,system-ui,sans-serif;margin:0;color:#102d27}.connex-portal-card p{font-size:14px;line-height:1.55;color:#53645b;margin:0;flex:1}.connex-portal-card .connex-card-link{font-size:13px;font-weight:700;color:#2d5b4b}.connex-card-number{font-size:10px;letter-spacing:1.7px;color:#69756f;font-weight:700}.connex-shortcuts{display:flex;flex-wrap:wrap;gap:12px 20px;padding:20px 0;font-size:13px;color:inherit}.connex-shortcuts a{text-decoration:underline;text-underline-offset:4px}.connex-join-links{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0}.connex-join-links .button{white-space:normal}.connex-join-links .button-dark{color:white}.connex-note{font-size:12px;line-height:1.6;color:#53645b;margin:0}.connex-portal-section{scroll-margin-top:100px}
+@media(max-width:1000px){.connex-portal-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.connex-portal-grid{grid-template-columns:1fr;gap:10px}.connex-portal-card{padding:18px}.brand .brand-mark.logo-mark{width:42px;height:42px}}
+@media(prefers-reduced-motion:reduce){.connex-portal-card{transition:none}.connex-portal-card:hover{transform:none}}
+</style>
+<link rel="stylesheet" href="plaude-branding.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Plaude Connex home">
+        <span class="brand-mark logo-mark"><img src="images/plaude-connex.svg" alt="Plaude Connex logo" class="brand-logo"></span>
+        <span class="brand-copy"><strong>PLAUDE CONNEX</strong><small>Connect. Create. Grow.</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a href="marketplace.html">Marketplace</a>
+        <a href="feed.html">Social Feed</a>
+        <a href="bookings.html">Book Services</a>
+        <a href="#portals">Explore</a>
+        <a class="nav-cta" href="account.html">My Account <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-orb orb-one"></div><div class="hero-orb orb-two"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> A connected UMP community</div>
+          <h1>Where ideas meet <span>opportunity.</span></h1>
+          <p class="hero-lead">A space for students, businesses and university leaders to connect, share ideas and build what comes next.</p>
+          <div class="hero-actions">
+            <a class="button button-gold" href="marketplace.html">Explore marketplace <span>→</span></a>
+            <a class="text-link" href="#about">Discover our vision <span>↗</span></a>
+          </div>
+          <div class="hero-note"><span class="note-icon">✳</span><span>One community. More possibilities.</span></div>
+        </div>
+        <div class="hero-visual">
+          <div class="visual-backdrop"></div>
+          <div class="photo-main">
+            <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1100&q=85" alt="Students collaborating around a table" />
+          </div>
+          <div class="floating-card card-top"><span class="mini-icon">✦</span><div><strong>Ideas into action</strong><small>Build something meaningful</small></div></div>
+          <div class="floating-card card-bottom"><div class="avatar-stack"><i> S </i><i> B </i><i> U </i></div><div><strong>Stronger together</strong><small>Students · Business · UMP</small></div></div>
+          <div class="visual-caption">CONNECTING THE CAMPUS</div>
+        </div>
+      </div>
+      <div class="hero-bottom container"><span>DISCOVER</span><span class="scroll-line"></span><span>WHAT'S POSSIBLE AT UMP</span></div>
+    </section>
+
+    <section class="intro section container" id="about">
+      <div class="section-kicker">THE CONNEX IDEA</div>
+      <div class="intro-grid">
+        <h2>More than a platform.<br><span>A community in motion.</span></h2>
+        <div class="intro-copy"><p>Plaude Connex brings the university ecosystem closer together. It gives people a place to discover talent, find support, share opportunities and turn promising ideas into real projects.</p><a class="underlined-link" href="#discover">See what you can do <span>→</span></a></div>
+      </div>
+    </section>
+
+    <section class="discover section" id="discover">
+      <div class="container">
+        <div class="section-heading">
+          <div><div class="section-kicker">EXPLORE CONNEX</div><h2>Find your way to <span>what's next.</span></h2></div>
+          <p>Whether you have an idea, a skill, a service or a goal, there's a place for you here.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card feature-large">
+            <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1000&q=85" alt="People discussing ideas at a meeting" />
+            <div class="feature-overlay"></div>
+            <div class="feature-content"><span class="feature-number">01 / IDEAS</span><h3>Ideas Hub</h3><p>Share solutions, pitch concepts and find people who can help bring your ideas to life.</p><a href="community.html" aria-label="Explore Ideas Hub">Explore ideas <span>↗</span></a></div>
+          </article>
+          <article class="feature-card">
+            <img src="https://images.unsplash.com/photo-1523726491678-bf852e717f6a?auto=format&fit=crop&w=900&q=85" alt="Creative workspace with laptop and design materials" />
+            <div class="feature-overlay"></div>
+            <div class="feature-content"><span class="feature-number">02 / NETWORK</span><h3>Networking Hub</h3><p>Meet people, discover skills and build useful connections across campus.</p><a href="profiles.html">Find your people <span>↗</span></a></div>
+          </article>
+          <article class="feature-card">
+            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=900&q=85" alt="Small business owner preparing an online order" />
+            <div class="feature-overlay"></div>
+            <div class="feature-content"><span class="feature-number">03 / BUSINESS</span><h3>Student Marketplace</h3><p>Put student-owned products and services in front of the UMP community.</p><a href="marketplace.html">Discover businesses <span>↗</span></a></div>
+          </article>
+          <article class="feature-card">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=85" alt="Team working together in a bright workspace" />
+            <div class="feature-overlay"></div>
+            <div class="feature-content"><span class="feature-number">04 / COMMUNITY</span><h3>Community</h3><p>Stay in the loop with campus conversations, projects and initiatives.</p><a href="feed.html">Get involved <span>↗</span></a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container connex-portal-section" id="portals">
+      <div class="section-kicker">YOUR CONNEX WORKSPACE</div>
+      <div class="section-heading"><div><h2>Everything you need. <span>One community.</span></h2></div><p>Explore the marketplace and social network, or sign in to access your assigned workspace.</p></div>
+      <div class="connex-portal-grid">
+        <a class="connex-portal-card" href="marketplace.html"><span class="connex-card-number">CONNEX / 01</span><h3>Marketplace</h3><p>Shop products from local entrepreneurs and manage your shopping bag.</p><span class="connex-card-link">Shop now →</span></a>
+        <a class="connex-portal-card" href="feed.html"><span class="connex-card-number">CONNEX / 02</span><h3>Social Feed</h3><p>See campus posts, photographs and Stories.</p><span class="connex-card-link">Open feed →</span></a>
+        <a class="connex-portal-card" href="profiles.html"><span class="connex-card-number">CONNEX / 03</span><h3>Student Network</h3><p>Discover profiles, skills, interests and collaborators.</p><span class="connex-card-link">Find members →</span></a>
+        <a class="connex-portal-card" href="bookings.html"><span class="connex-card-number">CONNEX / 04</span><h3>Book Services</h3><p>Discover service providers and request appointments.</p><span class="connex-card-link">Browse services →</span></a>
+        <a class="connex-portal-card" href="community.html"><span class="connex-card-number">CONNEX / 05</span><h3>Campus Hub</h3><p>Share ideas, submit requests and find collaborators.</p><span class="connex-card-link">Explore ideas →</span></a>
+        <a class="connex-portal-card" href="account.html"><span class="connex-card-number">CONNEX / 06</span><h3>My Account</h3><p>Manage your personal information, photographs and recovery settings.</p><span class="connex-card-link">Manage account →</span></a>
+        <a class="connex-portal-card" href="auth.html?mode=signin"><span class="connex-card-number">CONNEX / 07</span><h3>Seller Centre</h3><p>Manage your storefront, inventory and customer orders.</p><span class="connex-card-link">Open seller portal →</span></a>
+
+
+        <a class="connex-portal-card" href="security.html"><span class="connex-card-number">CONNEX / 08</span><h3>Security &amp; Privacy</h3><p>Manage authentication and personal information requests.</p><span class="connex-card-link">Manage security →</span></a>
+        <a class="connex-portal-card" href="policies.html"><span class="connex-card-number">CONNEX / 09</span><h3>Help &amp; Policies</h3><p>Read the platform’s draft trading and privacy policies.</p><span class="connex-card-link">Read policies →</span></a>
+      </div>
+      <p class="connex-note">Restricted workspaces require their existing account permissions. Online payments remain in test mode until live activation and readiness checks are complete.</p>
+    </section>
+
+    <section class="opportunities section container" id="opportunities">
+      <div class="opportunity-copy">
+        <div class="section-kicker">OPEN NEW DOORS</div>
+        <h2>Good connections can change <span>everything.</span></h2>
+        <p>Find opportunities to learn, collaborate and take your next step. Plaude Connex is designed to make useful information easier to discover.</p>
+        <a class="button button-dark" href="#join">Be part of it <span>→</span></a>
+      </div>
+      <div class="opportunity-list">
+        <div class="opportunity-item"><span class="op-icon">↗</span><div><h3>Internships & career pathways</h3><p>Discover ways to gain experience and prepare for your future.</p></div><span class="item-arrow">↗</span></div>
+        <div class="opportunity-item"><span class="op-icon">✳</span><div><h3>Events & competitions</h3><p>Find spaces to learn, participate and show what you can do.</p></div><span class="item-arrow">↗</span></div>
+        <div class="opportunity-item"><span class="op-icon">◎</span><div><h3>Entrepreneurship & collaboration</h3><p>Connect with people who can help move an idea forward.</p></div><span class="item-arrow">↗</span></div>
+      </div>
+    </section>
+
+    <section class="community section" id="community">
+      <div class="container community-inner">
+        <div><div class="section-kicker light-kicker">BUILT AROUND PEOPLE</div><h2>Different strengths.<br><span>One shared future.</span></h2></div>
+        <p>Students bring the ideas. Businesses bring experience. The university community creates the environment for both to grow.</p>
+        <a class="button button-gold" href="profiles.html">Connect with Plaude Connex <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="join section container" id="join">
+      <div class="join-panel">
+        <div class="join-copy"><div class="section-kicker">YOUR NEXT CONNECTION STARTS HERE</div><h2>Let's build something <span>together.</span></h2><p>Be part of a community that makes it easier to connect, create and grow.</p></div>
+        <form class="join-form" id="joinForm">
+          <div class="connex-join-links"><a class="button button-dark" href="auth.html?mode=signin">Sign in →</a><a class="button button-dark" href="auth.html?mode=signup">Register →</a><a class="button button-dark" href="auth.html?mode=signup&amp;account=seller">Become a seller →</a></div>
+          <label for="email">Get updates about Plaude Connex</label>
+          <div class="form-row"><input id="email" name="email" type="email" placeholder="Enter your email address" required /><button type="submit" aria-label="Submit email">Join <span>→</span></button></div>
+          <small id="formMessage">Optional mailing-list prototype — not account registration.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-top">
+      <a class="brand brand-footer" href="#home"><span class="brand-mark logo-mark"><img src="images/plaude-connex.svg" alt="Plaude Connex logo" class="brand-logo"></span><span class="brand-copy"><strong>PLAUDE CONNEX</strong><small>Connect. Create. Grow.</small></span></a>
+      <p>Connecting talent. Creating opportunities.<br>Building tomorrow.</p>
+      <a class="back-top" href="#home">Back to top ↑</a>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> Plaude Connex. Independent campus platform prototype.</span><span>Designed for the UMP community.</span></div>
+  
+<div class="plaude-credit plaude-credit--footer"><span class="plaude-label">Powered by</span><span class="plaude-wordmark">Plaude</span></div>
+</footer>
+
+  <script src="script.js"></script>
+<script src="plaude-branding.js" defer></script>
+</body>
+</html>

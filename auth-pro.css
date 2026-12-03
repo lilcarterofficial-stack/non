@@ -1,0 +1,66 @@
+/* Plaude Connex authentication visual layer. Loaded last. No non-auth dialog rules. */
+#modal:has(> #modalBody > .cxauth-layout){width:min(940px,calc(100% - 36px));max-width:none;max-height:94dvh;padding:0;border:1px solid #dbe4de;border-radius:20px;background:#fff;box-shadow:0 32px 100px #102d2750;color:#172923;overflow:auto;font-family:Manrope,'DM Sans',system-ui,sans-serif}
+#modal:has(> #modalBody > .cxauth-layout)::backdrop{background:#142d27a6;backdrop-filter:blur(5px)}
+#modal:has(> #modalBody > .cxauth-layout) .modal-head{padding:15px 25px;background:#fff;border-bottom:1px solid #e8ede9;position:sticky;top:0;z-index:3}
+#modal:has(> #modalBody > .cxauth-layout) .modal-head h2{font-size:15px;font-weight:750;letter-spacing:0;line-height:1.4;color:#263d34}
+#modal:has(> #modalBody > .cxauth-layout) #closeModal{border:1px solid #e1e8e2;border-radius:50%;width:35px;height:35px;min-height:35px;padding:0;background:#f4f7f4;color:#102d27;display:grid;place-items:center}
+#modal:has(> #modalBody > .cxauth-layout) #modalBody{padding:0;display:block;gap:0}
+#modal .cxauth-layout{display:grid;grid-template-columns:minmax(0, .95fr) minmax(0,1.05fr);align-items:stretch;min-height:490px}
+#modal .cxauth-visual{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(150deg,#102d27 10%,#214b3e 100%);color:#fff;padding:36px 34px 28px;display:flex;flex-direction:column;align-items:flex-start;gap:0;min-width:0}
+#modal .cxauth-visual:before,#modal .cxauth-visual:after{content:'';position:absolute;z-index:-1;border:1px solid #d8b66d24;border-radius:50%;pointer-events:none}
+#modal .cxauth-visual:before{width:380px;height:380px;right:-210px;top:-135px;box-shadow:0 0 0 32px #d8b66d0c,0 0 0 64px #d8b66d08}
+#modal .cxauth-visual:after{width:270px;height:270px;left:-160px;bottom:-150px;box-shadow:0 0 0 35px #d8b66d0c}
+#modal .cxauth-brand{display:flex;align-items:center;gap:11px;margin-bottom:46px}
+#modal .cxauth-mark{width:44px;height:44px;display:grid;place-items:center;border:1px solid #d8b66d66;border-radius:12px;background:#d8b66d;color:#102d27;font-size:19px;font-weight:850;letter-spacing:-1px}
+#modal .cxauth-wordmark{font-size:15px;font-weight:850;letter-spacing:1.2px}
+#modal .cxauth-kicker{font-size:10px;font-weight:800;letter-spacing:1.9px;line-height:1.4;color:#2d5b4b;margin:0}
+#modal .cxauth-visual .cxauth-kicker{color:#d8b66d}
+#modal .cxauth-display{font-size:clamp(32px,4vw,46px);line-height:1.07;font-weight:850;letter-spacing:-2px;margin:12px 0 16px;color:white;max-width:330px}
+#modal .cxauth-description{font-size:14px;line-height:1.65;color:#d6e3dc;margin:0 0 25px;max-width:295px}
+#modal .cxauth-features{display:grid;gap:13px;margin-bottom:25px}
+#modal .cxauth-feature{display:flex;align-items:center;gap:10px;color:#f1f5f0;font-size:13px;line-height:1.4}
+#modal .cxauth-check{width:23px;height:23px;border-radius:50%;display:grid;place-items:center;background:#ffffff13;color:#d8b66d;font-weight:800;flex:none}
+#modal .cxauth-foot{margin:auto 0 0;color:#b6c9bf;font-size:10px;letter-spacing:.4px}
+#modal .cxauth-pane{min-width:0;padding:36px 39px 28px;display:flex;flex-direction:column;gap:17px;background:white;justify-content:center}
+#modal .cxauth-intro{display:grid;gap:8px}
+#modal .cxauth-heading{margin:0;color:#102d27;font-size:clamp(25px,3vw,32px);font-weight:850;letter-spacing:-1.1px;line-height:1.15}
+#modal .cxauth-subtitle{margin:0;color:#64736b;font-size:13px;line-height:1.6}
+#modal .cxauth-pane form.stack{display:grid;gap:12px;margin:0}
+#modal .cxauth-pane form label{display:grid;gap:7px;font-size:12px;font-weight:750;color:#263e35;margin:0}
+#modal .cxauth-pane .field{box-sizing:border-box;width:100%;min-width:0;min-height:49px;font-size:14px;font-weight:400;line-height:1.4;border:1px solid #ccd8d1;border-radius:8px;background:#fff;color:#102d27;padding:12px 13px;margin:0;box-shadow:none;transition:border-color .15s,box-shadow .15s}
+#modal .cxauth-pane .field::placeholder{color:#829087;opacity:1}
+#modal .cxauth-pane .field:focus{outline:2px solid #2d5b4b;outline-offset:1px;border-color:#2d5b4b}
+#modal .cxauth-toggle{border:0;background:none;color:#2d5b4b;font-size:12px;font-weight:750;justify-self:end;padding:4px 0;min-height:26px;margin-top:-7px;cursor:pointer}
+#modal .cxauth-pane .auth-note,#modal .cxauth-university{font-size:11px;line-height:1.55;color:#52675b;margin:0;background:#f2f6f2;border-radius:6px;padding:9px 11px}
+#modal .cxauth-pane .auth-error:empty{display:none}
+#modal .cxauth-pane .auth-error:not(:empty){font-size:12px;line-height:1.5;color:#a12c28;background:#fff1f0;padding:10px;border-radius:7px;overflow-wrap:anywhere;margin:0}
+#modal .cxauth-pane .cxauth-submit{width:100%;min-height:49px;border-radius:8px;background:#102d27;color:#fff;border:1px solid #102d27;font-size:14px;font-weight:800;letter-spacing:.1px;box-shadow:0 5px 12px #102d2714;justify-content:center}
+#modal .cxauth-pane .cxauth-submit:hover:not(:disabled){background:#245043}
+#modal .cxauth-pane .cxauth-submit:disabled{opacity:.65;cursor:wait}
+#modal .cxauth-switch{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:0;padding-top:14px;border-top:1px solid #e4ebe5}
+#modal .cxauth-switch .btn{min-height:42px;padding:9px;border-radius:7px;background:white;border:1px solid #cedbd3;color:#254b3d;font-size:12px;justify-content:center;text-align:center;white-space:normal}
+#modal .cxauth-switch .btn[aria-current=true]{background:#edf3ef;border-color:#a8c3b2;color:#102d27}
+#modal .cxauth-switch [data-action=resetPassword]{grid-column:1/-1;border:none;background:transparent;color:#2d5b4b;min-height:33px;text-decoration:underline;text-underline-offset:3px}
+#modal .cxauth-pane [data-sms-recovery]{font-size:12px;min-height:40px;justify-content:center;white-space:normal}
+#modal .cxauth-links{display:grid;gap:9px;text-align:center;font-size:11px;line-height:1.5;color:#64736b;margin-top:2px}
+#modal .cxauth-links a{color:#2d5b4b;text-decoration:underline;text-underline-offset:3px}
+#modal .cxauth-return{background:#102d27;color:white;border:0;border-radius:8px;padding:13px;font-weight:750;cursor:pointer}
+#modal .cxauth-pane :is(button,a):focus-visible,#modal:has(> #modalBody > .cxauth-layout) #closeModal:focus-visible{outline:2px solid #2d5b4b;outline-offset:3px}
+@media(max-width:700px){#modal:has(> #modalBody > .cxauth-layout){width:calc(100% - 18px);border-radius:13px;max-height:94dvh}#modal:has(> #modalBody > .cxauth-layout) .modal-head{padding:10px 15px}#modal .cxauth-layout{grid-template-columns:minmax(0,1fr);min-height:0}#modal .cxauth-visual{padding:19px 20px 22px}#modal .cxauth-brand{margin-bottom:18px}#modal .cxauth-mark{width:34px;height:34px;font-size:15px;border-radius:8px}#modal .cxauth-wordmark{font-size:12px}#modal .cxauth-display{font-size:29px;letter-spacing:-1px;margin:6px 0 9px;max-width:none}#modal .cxauth-description{font-size:12px;margin:0;max-width:none}#modal .cxauth-features,#modal .cxauth-foot{display:none}#modal .cxauth-pane{padding:23px 20px;gap:15px}#modal .cxauth-heading{font-size:25px}#modal .cxauth-pane .field{font-size:16px;min-height:47px}}
+@media(prefers-reduced-motion:reduce){#modal .cxauth-pane .field{transition:none}}
+
+/* Connex private registration v1 — signup-only layout */
+#modal .cxauth-layout[data-mode="signup"]{grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr)}
+#modal .cxauth-layout[data-mode="signup"] .cxauth-pane{padding:25px 30px;justify-content:flex-start;gap:12px}
+#modal .cxauth-layout[data-mode="signup"] .cxauth-visual{padding-top:30px}
+#modal #authForm[data-mode="signup"] .cxreg-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#modal #authForm[data-mode="signup"] .cxreg-section{font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#2d5b4b;margin:5px 0 0;padding-bottom:7px;border-bottom:1px solid #e0e8e3}
+#modal #authForm[data-mode="signup"] .cxreg-note{font-size:11px;line-height:1.55;color:#52675b;margin:0;padding:9px 11px;background:#f2f6f2;border-radius:6px}
+#modal #authForm[data-mode="signup"] .cxreg-consent{display:flex;gap:9px;align-items:flex-start;line-height:1.55;font-size:12px;font-weight:400}
+#modal #authForm[data-mode="signup"] .cxreg-consent input{width:18px;height:18px;flex:none;margin:1px 0 0;accent-color:#2d5b4b}
+#modal #authForm[data-mode="signup"] .cxreg-consent a{color:#2d5b4b;text-decoration:underline}
+@media(max-width:700px){#modal .cxauth-layout[data-mode="signup"]{grid-template-columns:1fr}#modal .cxauth-layout[data-mode="signup"] .cxauth-pane{padding:20px}}
+@media(max-width:390px){#modal #authForm[data-mode="signup"] .cxreg-grid{grid-template-columns:1fr}}
+
+/* Plaude clapping-hands mark */
+#modal .cxauth-mark{background:#fff url("images/plaude-connex.svg") center/contain no-repeat!important;}
